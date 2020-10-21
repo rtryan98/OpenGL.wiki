@@ -7,8 +7,9 @@
 - Postprocessing
   - Bloom
 - Lighting
-  - Local Illumination
-    - Phong
+  - Local Illumination Techniques
+    - Phong / Blinn Phong
+  - Deferred Shading
 - Rays
   - Spheretracing
     - Mandelbulb
