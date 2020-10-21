@@ -3,11 +3,11 @@
 ---
 ### In Practice
 - General
-  - Model Loading with tinyobjloader
+  - Using tinyobjloader
 - Postprocessing
   - Bloom
 - Lighting
-  - Local Illumination Techniques
+  - Local Illumination
     - Phong / Blinn Phong
   - Deferred Shading
 - Rays
